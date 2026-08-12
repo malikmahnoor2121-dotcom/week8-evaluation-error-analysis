@@ -1,0 +1,25 @@
+text,sentiment
+I love this product,Positive
+Amazing service,Positive
+Very happy today,Positive
+Excellent work,Positive
+Best experience ever,Positive
+This is fantastic,Positive
+Good quality,Positive
+Highly recommended,Positive
+I hate this product,Negative
+Worst experience ever,Negative
+Very bad service,Negative
+Terrible quality,Negative
+Not good at all,Negative
+This is awful,Negative
+Waste of money,Negative
+I am disappointed,Negative
+It is okay,Neutral
+Average product,Neutral
+Nothing special,Neutral
+Fine service,Neutral
+Normal quality,Neutral
+Acceptable,Neutral
+Works as expected,Neutral
+Not bad,Neutral

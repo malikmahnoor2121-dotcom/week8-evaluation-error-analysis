@@ -1,0 +1,8 @@
+text,actual_sentiment,predicted_sentiment,confidence,correct
+Not good at all,Negative,Positive,0.46660612680140595,False
+Nothing special,Neutral,Negative,0.3712480548813518,False
+Works as expected,Neutral,Negative,0.3712480548813518,False
+Not bad,Neutral,Negative,0.4857885207255364,False
+Highly recommended,Positive,Negative,0.3712480548813518,False
+Very happy today,Positive,Negative,0.4857885207255364,False
+This is fantastic,Positive,Negative,0.4788554507200952,False

@@ -1,0 +1,9 @@
+text,actual_sentiment,predicted_sentiment,confidence,possible_sarcasm,ambiguous_sentiment,correct
+Waste of money,Negative,Negative,0.3712480548813518,False,False,True
+Not good at all,Negative,Positive,0.46660612680140595,False,False,False
+Nothing special,Neutral,Negative,0.3712480548813518,False,True,False
+Works as expected,Neutral,Negative,0.3712480548813518,False,False,False
+Not bad,Neutral,Negative,0.4857885207255364,False,True,False
+Highly recommended,Positive,Negative,0.3712480548813518,False,False,False
+Very happy today,Positive,Negative,0.4857885207255364,False,False,False
+This is fantastic,Positive,Negative,0.4788554507200952,False,False,False

@@ -1,0 +1,9 @@
+text,actual_sentiment,predicted_sentiment,confidence,correct,confidence_status
+Waste of money,Negative,Negative,0.3712480548813518,True,LOW_CONFIDENCE
+Not good at all,Negative,Positive,0.46660612680140595,False,LOW_CONFIDENCE
+Nothing special,Neutral,Negative,0.3712480548813518,False,LOW_CONFIDENCE
+Works as expected,Neutral,Negative,0.3712480548813518,False,LOW_CONFIDENCE
+Not bad,Neutral,Negative,0.4857885207255364,False,LOW_CONFIDENCE
+Highly recommended,Positive,Negative,0.3712480548813518,False,LOW_CONFIDENCE
+Very happy today,Positive,Negative,0.4857885207255364,False,LOW_CONFIDENCE
+This is fantastic,Positive,Negative,0.4788554507200952,False,LOW_CONFIDENCE
